@@ -1,8 +1,7 @@
 OxygenNEL
 ===========
 
-[![OxygenNEL Download](https://img.shields.io/github/downloads/OxygenNEL/Oxygen/total?color=0&logo=github)](https://github.com/OxygenNEL/Oxygen/releases/latest)
-[![Join Discord](https://img.shields.io/badge/Discord-Join%20Server-7289da?logo=discord&logoColor=white)](https://discord.gg/NVPA8uPDTa)
+[![OxygenNEL Download](https://img.shields.io/github/downloads/OxygenNEL/Oxygen/total?color=0&logo=github)](https://github.com/OxygenNEL/Oxygen/releases/)
 
 ## 本项目基于基于 [Codexus.OpenSDK](https://github.com/corpnetease/Codexus.OpenSDK) 以及 Codexus.Development.SDK 等SDK制作的第三方启动器
 ### 安装要求
